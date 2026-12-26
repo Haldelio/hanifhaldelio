@@ -20,11 +20,14 @@
 <h2 style="background-color: #1769AA; color: white; padding: 10px 15px; border-radius: 0;">  Activity </h2>
 - 6 January 2026 // I am happy to announce that I'm selected as Silver Category Award, The Outstanding Thesis 2025, Field of Science and Technology STEM, by GS Khon Kaen University.
 
+<h2 style="background-color: #1769AA; color: white; padding: 10px 15px; border-radius: 0;">  Doctoral Degree Researchs </h2>
+* Side project for QE topic: Spatial Statistic and Machine Learning for Monitoring Ground Motions and Seismic Activities in Myanmar, 2026. [(*Status on going*)](https://www.researchsquare.com/article/rs-9852122/v1). Khon Kaen University, Thailand.
+* Core Project (Not yet announced)
+
 <h2 style="background-color: #1769AA; color: white; padding: 10px 15px; border-radius: 0;">  Post-Master Degree Researcher </h2>
 * Department of Geography. Mahasarakham University, Thailand. Topic: Mapping Rubber Plantations Using Multi-Temporal Sentinel-1 and Sentinel-2 Data With a Machine Learning Approach. Earth Observation Technologies (EOT) for Land and Agricultural Development.   [(_2025_)](https://human.msu.ac.th/eot/). 
 
 <h2 style="background-color: #1769AA; color: white; padding: 10px 15px; border-radius: 0;">  Master Degree Researchs </h2>
-* Side project for QE topic: Spatial Statistic and Machine Learning for Monitoring Ground Motions and Seismic Activities in Myanmar, 2026. [(*Status on going*)](https://www.researchsquare.com/article/rs-9852122/v1). Khon Kaen University, Thailand.
 * Master Degree Research Topic: Potential of Ground Deformation Monitoring and Trend Analysis of Sinabung Volcano Using DInSAR and Geo-AI. [(2024)](https://kkuir.kku.ac.th/jspui/handle/123456789/39335).  Khon Kaen University. Thailand. 
 
 <h2 style="background-color: #1769AA; color: white; padding: 10px 15px; border-radius: 0;">  Publications (2022-Latest) </h2>
